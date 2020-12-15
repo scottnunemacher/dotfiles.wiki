@@ -1,5 +1,3 @@
-# About My Dotfiles
-
 My collection of dotfiles used for configuration.
 
 I hope this helps someone. Enjoy.
