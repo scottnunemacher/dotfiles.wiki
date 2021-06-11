@@ -6,6 +6,8 @@ The .bash_aliases file is the default way for bash to find a user's custom added
 
 **NOTE:** Some aliases & functions in the .bash_aliases file are macOS or Linux environment specific.
 
+**INFO** For a down-the-rabbit-hole view into startup bash profile files, visit [here](https://scriptingosx.com/2017/04/about-bash_profile-and-bashrc-on-macos/)
+
 ## .bash_fancyprompt File
 
 The .bash_fancyprompt file is a custom-created dotfile containing the shell PS1 prompt environment details and must be referenced in order to be used in the .bashrc or .bash_aliases file like this:
