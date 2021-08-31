@@ -69,7 +69,7 @@ No future (local only) tracking will take place of FILE.
 
 Change your mind and want to track FILE again? Run the following which will remove your local ignore-tracking and reset to origin/main:
 
-**NOTE:** this will catch you up to origin/main too if behind, but throw away any local changes you've made. Careful.
+**WARNING:** this will catch you up to origin/main too if behind, but throw away any local changes you've made. Careful.
 
 ```
 git reset --hard origin/main
