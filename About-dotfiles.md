@@ -101,6 +101,8 @@ I hope this helps someone. Enjoy.
 
 Clone | Copy | Edit your ❤️ out.
 
+## License
+
 MIT License
 
 Copyright (c) 2020 Scott Nunemacher
