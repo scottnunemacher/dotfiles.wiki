@@ -59,7 +59,23 @@ git checkout -t origin/main
 
 You are now up to date with 'origin/main'.
 
-Want to stop (local only) tracking FILE? Run: 
+Add your Git Credentials Name:
+
+```
+git config user.name "Your Name"
+```
+
+Add your Git Credentials Email:
+
+```
+git config user.email "your@email.com"
+```
+
+Done.
+
+# Extra
+
+Want to stop (local only) tracking one certain FILE? Run: 
 
 ```
 git update-index --assume-unchanged FILE
@@ -74,8 +90,6 @@ Change your mind and want to track FILE again? Run the following which will remo
 ```
 git reset --hard origin/main
 ```
-
-Done.
 
 > Cloning into a non-empty directory...
 >
